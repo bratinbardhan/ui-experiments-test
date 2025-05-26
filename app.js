@@ -68,3 +68,7 @@ function handle_284(el) {
   if (!el) return;
   el.classList.toggle('active');
 }
+
+function qs(selector, root = document) {
+  return root.querySelector(selector);
+}
