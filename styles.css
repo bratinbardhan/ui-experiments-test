@@ -26,3 +26,9 @@
 .card-952 { display: flex; gap: 9px; padding: 12px; }
 
 .card-951 { display: flex; gap: 12px; padding: 12px; }
+
+.grid-auto {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
